@@ -22,7 +22,7 @@ completion:
   flag:
     config: ["$files([.kdl])"]
     config-dir: ["$directories"]
-    data-đir: ["$directories"]
+    data-dir: ["$directories"]
     layout:
       [
         "$files([.kdl])",
@@ -72,7 +72,7 @@ commands:
     aliases: [da]
     description: Delete all sessions
     flags:
-      -f,--force: Kill the sessions if they're running before deleting them
+      -f, --force: Kill the sessions if they're running before deleting them
       -y, --yes: Automatic yes to prompts
 
   - name: delete-session
@@ -177,17 +177,17 @@ commands:
                 "toggle-pane-frames", "undo-rename-pane", "undo-rename-tab", "write", "write-chars" ]
       - name: launch-or-focus-plugin
         flags: 
-          -c, --configuration=:
-          -f, --floating:
-          -i, --in-place:
-          -m, --move-to-focused-tab:
-          -s, --skip-plugin-cache:
+          -c, --configuration=: Plugin Configuration
+          -f, --floating: Open the plugin in floating mode
+          -i, --in-place: Open the plugin in place of current pane
+          -m, --move-to-focused-tab: Move the plugin to focused tab
+          -s, --skip-plugin-cache: Skip plugin cache
       - name: launch-plugin
         flags: 
-          -c, --configuration=:
-          -f, --floating:
-          -i, --in-place:
-          -s, --skip-plugin-cache:
+          -c, --configuration=: Plugin Configuration
+          -f, --floating: Open the plugin in floating mode
+          -i, --in-place: Open the plugin in place of current pane
+          -s, --skip-plugin-cache: Skip plugin cache
       - name: list-clients
         description: List connected clients
       - name: move-focus
@@ -216,7 +216,7 @@ commands:
         description: Open a new pane in the specified direction [right|down]
         flags:
           -c, --close-on-exit: Close the pane immediately when its command exits
-          --configuration=:
+          --configuration=: Plugin Configuration
           --cwd=: Change the working directory of the new pane
           -d, --direction=: Direction to open the new pane in
           -f, --floating: Open the new pane in floating mode
@@ -228,7 +228,7 @@ commands:
           -x, --x=: x coordinates if the pane is floating as a bare integer (eg. 1) or percent (eg. 10%)
           -y, --y=: y coordinates if the pane is floating as a bare integer (eg. 1) or percent (eg. 10%)
           -p, --plugin=: Plugin to load
-          --skip-plugin-cache:
+          --skip-plugin-cache: Skip plugin cache
         completion:
           flag:
             direction: [ "right", "left", "up", "down"]
@@ -282,7 +282,7 @@ commands:
         description: Scroll up in the focused pane
       - name: start-or-reload-plugin
         flags:
-          -c, --configuration=:
+          -c, --configuration=: Plugin Configuration
       - name: switch-mode
         description: Switch input mode of all connected clients
         completion:
