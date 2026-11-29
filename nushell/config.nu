@@ -6,7 +6,7 @@ $env.config.history = {
     isolation: false # only available with sqlite file_format. true enables history isolation, false disables it. true will allow the history to be isolated to the current session using up/down arrows. false will allow the history to be shared across all sessions.
 }
 $env.config.buffer_editor = "hx" # command that will be used to edit the current line buffer with ctrl+o, if unset fallback to $env.EDITOR and $env.VISUAL
-$env.config.edit_mode = "vi" # emacs, vi
+$env.config.edit_mode = "helix" # emacs, vi
 
 
 $env.config = ($env.config | update hooks ($env.config.hooks | default {} env_change))
@@ -27,10 +27,15 @@ alias ":qa" = exit
 alias ":wq" = exit
 alias ":wqa" = exit
 
-use ~/.cache/starship/init.nu
-source ~/.cache/zoxide/.zoxide.nu
-source ~/.cache/atuin/init.nu
-source ~/.cache/carapace/init.nu
+if $nu.is-interactive {
+    use ~/.cache/starship/init.nu
+    source ~/.cache/zoxide/.zoxide.nu
+    source ~/.cache/atuin/init.nu
+    # source ~/.cache/carapace/init.nu
+    source ~/.config/nushell/scripts/carapace.nu
+}
 
 use ./yazi.nu *
 use ./ya.nu *
+
+fastfetch

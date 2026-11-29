@@ -1,7 +1,8 @@
 # Appearance
 font-size = 10.2
-theme = GruvboxDarkHard
+theme = noctalia
 gtk-tabs-location = hidden
+window-padding-x = 5
 
 # Shell
 command = nu
@@ -11,10 +12,10 @@ command = nu
 keybind = ctrl+shift+s=toggle_tab_overview
 
 ## splitting panes
-keybind = ctrl+shift+h=new_split:left
-keybind = ctrl+shift+j=new_split:down
-keybind = ctrl+shift+l=new_split:right
-keybind = ctrl+shift+k=new_split:up
+keybind = alt+p>h=new_split:left
+keybind = alt+p>j=new_split:down
+keybind = alt+p>k=new_split:up
+keybind = alt+p>l=new_split:right
 keybind = ctrl+shift+e=unbind
 keybind = ctrl+shift+o=unbind
 
@@ -23,3 +24,14 @@ keybind = alt+h=goto_split:left
 keybind = alt+j=goto_split:down
 keybind = alt+l=goto_split:right
 keybind = alt+k=goto_split:up
+
+## goto_tabs
+keybind = alt+t>1=goto_tab:1
+keybind = alt+t>2=goto_tab:2
+keybind = alt+t>3=goto_tab:3
+keybind = alt+t>4=goto_tab:4
+keybind = alt+t>5=goto_tab:5
+keybind = alt+t>6=goto_tab:6
+keybind = alt+t>7=goto_tab:7
+keybind = alt+t>8=goto_tab:8
+keybind = alt+t>9=goto_tab:9

@@ -1,3 +1,5 @@
+theme = "noctalia"
+
 [editor]
 line-number = "relative"
 true-color = true
@@ -10,4 +12,3 @@ enable = true
 max-wrap = 25 # increase value to reduce forced mid-word wrapping
 max-indent-retain = 0
 wrap-indicator = "\ueb80\t"
-

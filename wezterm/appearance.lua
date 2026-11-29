@@ -39,7 +39,7 @@ return {
 		end)
 	end,
 	setup_appearance = function(config)
-		config.color_scheme = "Gruvbox Dark (Gogh)"
+		config.color_scheme = "Noctalia"
 		config.enable_tab_bar = false
 		config.use_fancy_tab_bar = true
 		config.window_padding = { left = 4, right = 4, top = 4, bottom = 4 }

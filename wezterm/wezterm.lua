@@ -15,7 +15,7 @@ end
 
 -- Color and Appearance
 local appearance = require("appearance")
-appearance.setup_random_theme()
+-- appearance.setup_random_theme()
 appearance.setup_appearance(config)
 
 -- Fonts
@@ -30,4 +30,5 @@ programs.setup_programs(config)
 local keys = require("keys")
 keys.setup_keys(config)
 
+config.color_scheme = "Noctalia"
 return config
